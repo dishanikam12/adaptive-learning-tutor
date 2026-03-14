@@ -1,0 +1,149 @@
+.onboarding {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 0.5rem 0;
+}
+
+.onboarding-hero {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.onboarding-hero h1 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1rem;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.steps {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.steps span {
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.steps span.active {
+  color: var(--accent);
+  font-weight: 500;
+  background: var(--accent-bg);
+}
+
+.onboard-form-section h2,
+.chat-card h2 {
+  margin-top: 0;
+}
+
+.onboarding .subtitle {
+  color: var(--text);
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+}
+
+.onboard-form label {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.onboard-form label:last-of-type {
+  margin-bottom: 1.25rem;
+}
+
+.onboard-form label input,
+.onboard-form label select {
+  display: block;
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  background: var(--bg);
+}
+
+.onboard-form label input:focus,
+.onboard-form label select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.onboard-form .btn {
+  width: 100%;
+  padding: 0.75rem;
+}
+
+.chat-step .chat-card {
+  padding: 1.25rem;
+}
+
+.chat-step .messages {
+  max-height: 320px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.chat-step .msg {
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.5rem;
+  white-space: pre-wrap;
+  font-size: 0.95rem;
+}
+
+.chat-step .msg.assistant {
+  background: var(--code-bg);
+  color: var(--text-h);
+  border: 1px solid var(--border);
+}
+
+.chat-step .msg.user {
+  background: var(--accent-bg);
+  margin-left: 1.5rem;
+  border: 1px solid var(--accent-border);
+}
+
+.chat-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  background: var(--bg);
+}
+
+.chat-form input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.chat-form .btn {
+  flex-shrink: 0;
+}
+
+.chat-form .btn .spinner {
+  margin-right: 0.25rem;
+  vertical-align: middle;
+}

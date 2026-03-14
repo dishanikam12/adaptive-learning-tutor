@@ -1,0 +1,169 @@
+.session {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.session-start .session-intro {
+  padding: 2rem;
+  text-align: center;
+}
+
+.session-start .session-intro h1 {
+  margin-bottom: 0.75rem;
+}
+
+.session-desc {
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.session-start .btn.primary {
+  min-width: 160px;
+}
+
+.session-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.toolbar-back {
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.toolbar-back:hover {
+  text-decoration: none;
+}
+
+.toolbar-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.session-timer {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.session-active .messages {
+  max-height: 50vh;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.session-active .msg {
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.5rem;
+  white-space: pre-wrap;
+  font-size: 0.95rem;
+}
+
+.session-active .msg.assistant {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-h);
+}
+
+.session-active .msg.user {
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  margin-left: 1rem;
+}
+
+.quiz-section {
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.quiz-section h3 {
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+}
+
+.quiz-instruction {
+  font-size: 0.9rem;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.quiz-q {
+  margin-bottom: 1.25rem;
+}
+
+.quiz-q:last-child {
+  margin-bottom: 0;
+}
+
+.quiz-question {
+  font-weight: 500;
+  color: var(--text-h);
+  margin-bottom: 0.5rem;
+}
+
+.quiz-num {
+  color: var(--accent);
+  margin-right: 0.25rem;
+}
+
+.quiz-options {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.quiz-options li {
+  margin-bottom: 0.35rem;
+}
+
+.quiz-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  padding: 0.4rem 0;
+  font-size: 0.95rem;
+}
+
+.quiz-options input[type="radio"] {
+  flex-shrink: 0;
+}
+
+.quiz-open-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  background: var(--bg);
+}
+
+.session-input-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.session-input-form input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  background: var(--bg);
+}
+
+.session-input-form input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.session-input-form .btn {
+  flex-shrink: 0;
+}
