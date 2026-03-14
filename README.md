@@ -45,7 +45,7 @@ A personal AI tutor that builds a structured learning plan, delivers content, te
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/adaptive-learning-tutor.git
+git clone https://github.com/dishanikam12/adaptive-learning-tutor.git
 cd adaptive-learning-tutor
 ```
 
