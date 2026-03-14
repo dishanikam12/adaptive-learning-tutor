@@ -1,6 +1,6 @@
 # Adaptive Learning Tutor
 
-A personal AI tutor that builds a structured learning plan, delivers content, tests your understanding, and adapts based on your performance across multiple sessions. Built with Claude (Anthropic), FastAPI, and React.
+A **personal tutor agent** that builds a structured learning plan, delivers content, tests your understanding, and adapts based on your performance across multiple sessions. The agent is powered by **Claude** (Anthropic) and uses tool use, multi-turn conversation, and persistent memory. Built with FastAPI and React.
 
 ![Adaptive Tutor](https://img.shields.io/badge/React-18+-61DAFB?logo=react)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi)
@@ -19,6 +19,17 @@ A personal AI tutor that builds a structured learning plan, delivers content, te
 | **Progress dashboard** | Visual progress bar, sessions completed, time spent, areas to revisit, and full curriculum view. |
 | **Resource curation** | Optional web search (Tavily) for up-to-date papers, videos, and docs per module. |
 | **Demo mode** | If the API is unavailable (e.g. no credits), the app runs with mock responses so you can try the full flow. |
+
+---
+
+## The agent & Claude
+
+This project is built around an **AI agent** (not a single prompt or chatbot): the tutor is a Claude-based agent that reasons, plans, and acts over multiple turns.
+
+- **Claude as the brain** — [Anthropic’s Claude API](https://www.anthropic.com/api) drives onboarding, curriculum generation, teaching, and quiz design. The agent uses **tool use**: it calls backend tools (e.g. get progress, save curriculum, search the web) and uses the results to decide the next step.
+- **System prompts** — Separate prompts define the agent’s behavior for onboarding (diagnostic questions, then curriculum generation) and for learning sessions (teach one concept, then quiz, then update progress).
+- **Multi-turn & memory** — Conversation history is sent to Claude each turn. Progress (curriculum, completed concepts, knowledge gaps) is stored and passed in via tools so the agent always knows what the user has learned and what to teach next.
+- **Adaptive behavior** — The agent reads quiz results and knowledge gaps from tools and adjusts: it revisits weak areas, speeds up when the user is strong, and can suggest resources via web search (Tavily). That planning-and-acting loop is what makes it an agent rather than a static Q&A bot.
 
 ---
 
@@ -136,11 +147,12 @@ adaptive-learning-tutor/
 
 ## Why this project
 
-- **Multi-turn memory** — Progress and curriculum persist across sessions.
-- **Planning & reasoning** — The agent structures a learning path, not just one-off answers.
-- **Tool use** — Web search and persistent storage show real agent tool integration.
+- **It’s an agent** — Claude is used as an agent with tools and memory, not a one-shot chatbot.
+- **Multi-turn memory** — Progress and curriculum persist across sessions and are fed back to Claude via tools.
+- **Planning & reasoning** — The agent structures a learning path and decides what to teach next.
+- **Tool use** — Web search (Tavily) and persistent storage (get/save progress, curriculum) show real agent tool integration.
 - **Adaptive behavior** — Pace and content change based on quiz results and knowledge gaps.
-- **Portfolio-ready** — Clear value, modern stack, and a complete user flow.
+- **Portfolio-ready** — Clear value, modern stack (Claude + FastAPI + React), and a complete user flow.
 
 ---
 
